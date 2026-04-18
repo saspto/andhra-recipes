@@ -1,0 +1,14 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "andhra-recipes"
+region = "us-east-1"
+confirm_changeset = false
+capabilities = "CAPABILITY_IAM CAPABILITY_AUTO_EXPAND"
+resolve_s3 = true
+s3_prefix = "andhra-recipes"
+parameter_overrides = "Environment=prod"
+
+[default.build.parameters]
+cached = true
+parallel = true

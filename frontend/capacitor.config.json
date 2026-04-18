@@ -1,0 +1,15 @@
+{
+  "appId": "com.andhrarecipes.app",
+  "appName": "Andhra Recipes",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "Dark",
+      "backgroundColor": "#8B0000"
+    }
+  }
+}
